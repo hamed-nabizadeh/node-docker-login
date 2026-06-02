@@ -1,0 +1,18 @@
+<link rel="stylesheet" href="/style.css">
+
+<div class="container">
+
+  <%- include('partials/navbar') %>
+
+  <h1>Settings</h1>
+
+  <form method="POST">
+    <input name="name" value="<%= user.name %>" />
+    <input name="username" value="<%= user.username %>" />
+    <input name="email" value="<%= user.email %>" />
+    <input name="avatar" value="<%= user.avatar %>" />
+
+    <button>Update</button>
+  </form>
+
+</div>
